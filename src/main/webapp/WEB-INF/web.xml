@@ -1,0 +1,12 @@
+<web-app>
+
+<servlet>
+ <servlet-name>order</servlet-name>
+ <servlet-class>com.wip.foodordermanagement.servlet.OrderServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+ <servlet-name>order</servlet-name>
+ <url-pattern>/order</url-pattern>
+</servlet-mapping>
+</web-app>
